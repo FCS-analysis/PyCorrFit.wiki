@@ -9,7 +9,3 @@ PyCorrFit is a general-purpose FCS evaluation software that,  amongst other form
 supports the established ConfoCor3 ~.fcs  file format and which comes with several
 built-in model functions,  covering a wide range of applications including multiple
 diffusional  species or total internal reflection (TIR-) FCS. For more information, visit the official homepage at http://pycorrfit.craban.de.
-
-
-- [Download the latest version] (https://github.com/paulmueller/PyCorrFit/releases)  
-- [Run PyCorrFit from source] (https://github.com/paulmueller/PyCorrFit/wiki/Running-PyCorrFit-from-source)
