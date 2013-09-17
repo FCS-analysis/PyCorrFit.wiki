@@ -1,0 +1,1 @@
+Checkout the [model function examples](https://github.com/paulmueller/PyCorrFit/tree/master/doc-src/Additional%20model%20functions). Download the ~.txt files by (Windows/Linux) right-click and "Save As...". You will find detailed instructions in the [documentation of PyCorrFit](https://github.com/paulmueller/PyCorrFit/raw/master/PyCorrFit_doc.pdf).
