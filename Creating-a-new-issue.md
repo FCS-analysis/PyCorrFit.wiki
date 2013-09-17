@@ -1,4 +1,6 @@
-PyCorrFit is still actively maintained. If you need help, need a feature, or found a bug please [open a new issue](https://github.com/paulmueller/PyCorrFit/issues/new) for PyCorrFit. In order to do so, you will have to register (for free) with GitHub.  
-Please make sure to state your question as clearly as possible.  
+PyCorrFit is still actively maintained. If you need help, need a feature, or found a bug please [open a new issue](https://github.com/paulmueller/PyCorrFit/issues/new) for PyCorrFit. In order to do so, you will have to [register](https://github.com/signup/free) (for free) with GitHub.  
 
-Note: Please refrain from writing me emails. GitHub is a very good platform for discussing open issues. 
+When opening a new issue, make sure that:
+- You state your question as clearly as possible.
+- You consulted the [documentation](https://github.com/paulmueller/PyCorrFit/raw/master/PyCorrFit_doc.pdf) first.
+- You are not opening a duplicate issue. If somebody else has had the same issue, please comment on the corresponding thread to let me know the issue is important.
