@@ -49,8 +49,11 @@ Ubuntu-Linux
 
 	- Install latest python packages into that environment:
 
-			pip install -U numpy scipy sympy
+			pip install -U sympy
 
+	- If numpy and scipy are not up-to-date:
+
+			pip install -U numpy scipy
 
 Windows (XP/7)
 -------------------
