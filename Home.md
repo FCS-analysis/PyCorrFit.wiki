@@ -1,11 +1,8 @@
 ![PyCorrFit](https://raw.github.com/paulmueller/PyCorrFit/master/doc-src/Images/PyCorrFit_logo_dark.png)
 =========
 
-In current research, fluorescence correlation spectrsocopy (FCS) is  applied to
-characterize dynamical processes in vitro and in vivo.  Commercial FCS setups only
-permit data analysis that is limited to  a specific instrument by the use of in-house
-file formats or a  finite number of implemented correlation model functions.
-PyCorrFit is a general-purpose FCS evaluation software that,  amongst other formats,
-supports the established ConfoCor3 ~.fcs  file format and which comes with several
-built-in model functions,  covering a wide range of applications including multiple
-diffusional  species or total internal reflection (TIR-) FCS. For more information, visit the official homepage at http://pycorrfit.craban.de.
+Welcome to the PyCorrFit wiki pages - Wiki pages from users for users of PyCorrFit.
+
+You need to be signed in to edit or create articles. Click on [Pages](https://github.com/paulmueller/PyCorrFit/wiki/_pages) to view all articles.
+
+Everyone with a GitHub account can create articles in this wiki. If you wish to have your article included in the [documentation](https://github.com/paulmueller/PyCorrFit/raw/master/PyCorrFit_doc.pdf) of PyCorrFit, please [create a new issue](https://github.com/paulmueller/PyCorrFit/issues/new).
