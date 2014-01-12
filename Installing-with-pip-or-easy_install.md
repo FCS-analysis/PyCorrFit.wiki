@@ -5,10 +5,11 @@ Create directory for virtual environments.
   
     mkdir ~/virtualenvironment  
 
-Create subdirectory for PyCorrFit.
+Create the virtual environment with system-site-packages enabled.
 
-    virtualenv ~/virtualenvironment/pycorrfit  
+    virtualenv ~/virtualenvironment/pycorrfit  --system-site-packages  
 
+This should have also installed pip in the *bin* subdirectory.
 Activate the environment.
 
     cd ~/virtualenvironment/pycorrfit/bin  
@@ -18,6 +19,14 @@ Install PyCorrFit using pip.
 This should install all dependencies, except the latex plotting features (see documentation).    
 
     pip install pycorrfit  
+
+Run PyCorrFit:
+
+    python PyCorrFit.py
+
+Deactivate the environment after you are done.
+
+    deactivate
 
 
     
