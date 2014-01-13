@@ -40,11 +40,11 @@ This should install all dependencies, except the latex plotting features (see do
 
 Run PyCorrFit:
 
-    ~/virtualenvironment/pycorrfit/bin  
+    ~/virtualenvironment/pycorrfit/bin/pycorrfit
 
 or alternatively:
 
-    python ~/virtualenvironment/pycorrfit/lib/python2.7/site-packages/pycorrfit
+    python ~/virtualenvironment/pycorrfit/lib/python2.7/site-packages/pycorrfit/PyCorrFit.py
 
 Deactivate the environment after you are done.
 
