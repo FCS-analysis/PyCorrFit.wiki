@@ -9,7 +9,7 @@ First, make sure you have python2.7 and as many of these packages installed on y
     python-wxgtk2.8-dbg  
 
 If you do not have these packages, pip will try to install them for you.  
-Optional packages for latex plotting:
+Optional packages for Latex plotting:
 
     texlive-latex-extra  
     texlive-math-extra  
@@ -18,8 +18,8 @@ Optional packages for latex plotting:
 
 There are several tutorials on how to install python packages with pip or easy_install (e.g. [here](http://www.pythonforbeginners.com/basics/how-to-use-python-virtualenv/)).
 
-This is the recommended way to install PyCorrFit with pip.  
-Create directory for virtual environments.
+We will install PyCorrFit in a virtual environment.
+First, create a directory for virtual environments.
   
     mkdir ~/virtualenvironment  
 
@@ -50,5 +50,6 @@ Deactivate the environment after you are done.
 
     deactivate
 
+I recommend you to use a virtual environment for the installation of PyCorrFit, because this is safer. If you feel lucky and have administration privileges, you can also install PyCorrFit via `sudo pip install pycorrfit` (On a Linux machine) without a virtual environment.
 
     
