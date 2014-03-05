@@ -7,6 +7,7 @@ First, make sure you have python2.7 and as many of these packages installed on y
     python-yaml   
     python-wxtools  
     python-wxgtk2.8-dbg  
+    python-pip  
 
 If you do not have these packages, pip will try to install them for you.  
 Optional packages for Latex plotting:
