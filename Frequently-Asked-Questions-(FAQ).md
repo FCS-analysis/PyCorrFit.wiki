@@ -14,4 +14,4 @@ PyCorrFit is written in Python. Any operating system with a Python installation 
         sudo pip install pycorrfit 
 
     PyCorrFit can then be executed by typing `pycorrfit` in a terminal.  
-    If you wish to have a binary for your operating system or if the binary does not work, you can [create an issue](https://github.com/paulmueller/PyCorrFit/wiki/Creating-a-new-issue).
+    If you wish to have a binary for your operating system or if the binary does not work, you can [file an issue](https://github.com/paulmueller/PyCorrFit/wiki/Creating-a-new-issue).
