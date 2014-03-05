@@ -15,3 +15,7 @@ PyCorrFit is written in Python. Any operating system with a Python installation 
 
     PyCorrFit can then be executed by typing `pycorrfit` in a terminal.  
     If you wish to have a binary for your operating system or if the binary does not work, you can [file an issue](https://github.com/paulmueller/PyCorrFit/wiki/Creating-a-new-issue).
+
+4. **PyCorrFit has been "debianized". Why am I not able to find it in the repositories via `apt-cache search pycorrfit`?**
+PyCorrFit is a relatively young software. Currently, it is available in the unstable branch ([sid](https://packages.debian.org/de/sid/pycorrfit)) and in the testing branch ([jessie](https://packages.debian.org/de/jessie/python/pycorrfit)). Ubuntu periodically imports packages from the testing branch. However, older versions of Ubuntu at some point stop doing this. PyCorrFit is available in the [Ubuntu repositories](http://packages.ubuntu.com/de/trusty/pycorrfit) as of version 14.04 LTS "Trusty Tahr".  
+    For more information on Debian repositories can be found e.g. in [this thread](http://askubuntu.com/questions/1336/how-is-ubuntu-different-from-debian).
