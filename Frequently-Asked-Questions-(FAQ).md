@@ -7,7 +7,7 @@ The "tau" = square error is a unicode probelm in Windows. You need to install Mi
 
 
 3. **There is no working binary for my operating system in [Releases](https://github.com/paulmueller/PyCorrFit/releases). What can I do?**  
-PyCorrFit is written in Python. Any operating system with a Python installation can run PyCorrFit. I recommend to install PyCorrFit in a virtual environment, as described in [this HowTo](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip). Alternatively, you can install the latest PyCorrFit release with full functionality with this three-liner (all Debian-like systems, Ubuntu):
+PyCorrFit is written in Python. Any operating system with a Python installation can run PyCorrFit without compiling the program. I recommend to install PyCorrFit in a virtual environment, as described in [this HowTo](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip). Alternatively, you can install the latest PyCorrFit release with full functionality with this three-liner (all Debian-like systems, Ubuntu):
 
         sudo apt-get install python-matplotlib python-numpy python-scipy python-sympy python-yaml python-wxtools python-wxgtk2.8-dbg
         sudo apt-get install python-pip texlive-latex-extra texlive-math-extra texlive-science  
