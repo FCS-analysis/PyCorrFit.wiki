@@ -14,7 +14,6 @@ Ubuntu-Linux
 		python-scipy
 		python-sympy
 		python-yaml
-		python-wxtools
 		python-wxgtk2.8-dbg
 
 - In order to use the Latex-plotting features of PyCorrFit, install
