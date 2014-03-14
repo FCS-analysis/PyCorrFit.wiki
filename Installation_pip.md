@@ -1,4 +1,4 @@
-First, make sure you have python2.7 and as many of these packages installed on your system. We will use them with the *system-site-packages* option from within our virtual environment.
+First, make sure you have python2.7 these packages installed on your system. We will use them with the *system-site-packages* option from within our virtual environment.
 
     python-matplotlib  
     python-numpy  
@@ -9,7 +9,6 @@ First, make sure you have python2.7 and as many of these packages installed on y
     python-wxgtk2.8-dbg  
     python-pip  
 
-If you do not have these packages, pip will try to install them for you.  
 Optional packages for Latex plotting:
 
     texlive-latex-extra  
