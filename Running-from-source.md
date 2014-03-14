@@ -1,9 +1,14 @@
 This repository contains the source scripts of PyCorrFit. The Python language enables the program to be run on many different platforms. If you do not want to install Python on your system, checkout the [releases](https://github.com/paulmueller/PyCorrFit/releases) for pre-compiled binaries.
-If you want to compile the sources for your own system using [PyInstaller](http://www.pyinstaller.org), take a look at the [Pyinstaller How-To](https://github.com/paulmueller/PyCorrFit/tree/master/pyinstaller-howto).
 
 To run PyCorrFit from source, download the contents of this repository, install the necessary modules (see below), and execute
 
 	python PyCorrFit/src/PyCorrFit.py
+
+
+Compiling PyCorrFit
+------------------
+It is not necessary to compile the program, once the Python environment is set up. However, if you wish to compile and distribute PyCorrFit with your own patches, you can use [PyInstaller](http://www.pyinstaller.org). Have a look at the [Pyinstaller How-To](https://github.com/paulmueller/PyCorrFit/tree/master/pyinstaller-howto) for more information.
+
 
 Ubuntu-Linux
 -------------------
