@@ -4,12 +4,6 @@ To run PyCorrFit from source, download the contents of this repository, install 
 
 	python PyCorrFit/src/PyCorrFit.py
 
-
-Compiling PyCorrFit
-------------------
-It is not necessary to compile the program, once the Python environment is set up. However, if you wish to compile and distribute PyCorrFit with your own patches, you can use [PyInstaller](http://www.pyinstaller.org). Have a look at the [Pyinstaller How-To](https://github.com/paulmueller/PyCorrFit/tree/master/pyinstaller-howto) for more information.
-
-
 Ubuntu-Linux
 -------------------
 
