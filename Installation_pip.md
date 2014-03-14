@@ -5,7 +5,6 @@ First, make sure you have python2.7 these packages installed on your system. We 
     python-scipy  
     python-sympy  
     python-yaml   
-    python-wxtools  
     python-wxgtk2.8-dbg  
     python-pip  
 
