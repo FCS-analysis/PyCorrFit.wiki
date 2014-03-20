@@ -20,8 +20,8 @@ Usually, PyCorrFit should give you a warning if additional software needs to be 
 3. ##### There is no working binary for my operating system in [Releases](https://github.com/paulmueller/PyCorrFit/releases). What can I do?
 PyCorrFit is written in Python. Any operating system with a Python installation can run PyCorrFit without compiling the program. I recommend to install PyCorrFit in a virtual environment, as described in [this HowTo](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip). Alternatively, you can install the latest PyCorrFit release with full functionality with this three-liner (all Debian-like systems, Ubuntu):
 
-        sudo apt-get install python-matplotlib python-numpy python-scipy python-sympy python-yaml python-wxtools python-wxgtk2.8-dbg
-        sudo apt-get install python-pip texlive-latex-extra texlive-math-extra texlive-science  
+        sudo apt-get install python-matplotlib python-numpy python-scipy python-sympy python-wxgtk2.8-dbg python-yaml 
+        sudo apt-get install dvipng ghostscript python-pip texlive-base texlive-latex-base texlive-math-extra tex-common
         sudo pip install pycorrfit 
 
     PyCorrFit can then be executed by typing `pycorrfit` in a terminal.  
