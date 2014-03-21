@@ -73,7 +73,7 @@ Windows (XP/7)
 
 - In a [command line](http://www.computerhope.com/issues/chdos.htm), execute:   
 
-		easy_install numpy pyfits pyyaml 
+		easy_install numpy pyyaml 
 
 - matplotlib, scipy, sympy, and wxpython (unicode) have to be manually installed (for Python 2.7)   
 	http://sourceforge.net/projects/matplotlib/files/matplotlib/ (unicode version)   
