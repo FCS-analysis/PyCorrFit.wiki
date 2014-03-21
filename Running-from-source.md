@@ -21,11 +21,12 @@ Ubuntu-Linux
 
 - In order to use the Latex-plotting features of PyCorrFit, install
 
+		dvipng
+		ghostscript
 		texlive-latex-base
 		texlive-math-extra
-		dvipng
-                ghostscript
 
+    
 - The following steps are optional but might increase performance on Ubuntu 12.04. Up-to-date python packages can easily be installed using pip. 
 	- Install
 
