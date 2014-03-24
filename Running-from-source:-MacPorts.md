@@ -12,10 +12,9 @@ PyCorrFit can be run using [MacPorts](www.macports.org).
 5. `sudo port select --list python`   
 6. `sudo port select --set python python27`   
 
-    sudo port install py27-matplotlib py27-numpy py27-scipy py27-sympy py27-yaml py27-wxpython-3.0  
+    sudo port install py27-matplotlib py27-numpy py27-scipy py27-sympy py27-yaml wxgtk-2.8 py27-wxpython-2.8  
 
-
-There is bug though with the new wxpython: The main window seems to resize to a very small area.
+7. Execute PyCorrFit by executing `python src/PyCorrFit.py`.
 
 Off-topic:  
 If you need opencv, you would have to install it with `sudo port install opencv +python27`    
