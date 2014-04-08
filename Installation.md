@@ -1,0 +1,13 @@
+The installation of PyCorrFit is simple. Simply go to [releases](https://github.com/paulmueller/PyCorrFit/releases) and download the binary for your system.
+
+### Windows
+Download the executable file and double-click on the `PyCorrFit.exe` icon.
+
+### Mac OSx
+Download the zip file, extract the executable file (automatically done on modern versions of Mac OSx). To launch the application, dragg the file into an open terminal and press enter.
+
+### Ubuntu/Debian
+Download the zip file, extract the executable file. To launch the application, double-click the executable file in the file manager or dragg the file into an open terminal and press enter.
+
+### from source
+Running PyCorrFit from source is much more complicated. If you do not have a particular reason to do so, we recommend to use the binary ececutables as described above.
