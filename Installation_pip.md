@@ -1,4 +1,4 @@
-This article describes the installation using pip. For general installation instructions, see [**Installation**](https://github.com/paulmueller/PyCorrFit/wiki/Installation).
+**This article describes the installation using pip. For general installation instructions, see [Installation](https://github.com/paulmueller/PyCorrFit/wiki/Installation).**
 
 First, make sure you have python2.7 these packages installed on your system. We will use them with the *system-site-packages* option from within our virtual environment.
 
