@@ -33,7 +33,7 @@ Alternatively, to run PyCorrFit from source, download the contents of this repos
 - In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly) from http://www.miktex.org/.
 
 #### Mac OSx
-There are two ways to get PyCorrFit running. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with packages (using .dmg files) as described here:
+There are two ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with packages (using .dmg files) as described here:
 
 - Download and install Python 2.7.3:   
 	http://www.python.org/download/releases/2.7.3/
