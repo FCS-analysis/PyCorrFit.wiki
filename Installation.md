@@ -4,7 +4,7 @@ The installation of PyCorrFit is simple. Simply go to [releases](https://github.
 Download the executable file and double-click on the `PyCorrFit.exe` icon.
 
 ### Mac OSx
-Download the zip file, extract the executable file (automatically done on modern versions of Mac OSx). To launch the application, dragg the file into an open terminal and press enter.
+Download the zip file, extract the executable file (automatically done on modern versions of Mac OSx). if double clicking does not work, dragg the file into Terminal.app from the programs/utilities folder.
 
 ### Ubuntu/Debian
 Download the zip file, extract the executable file. To launch the application, double-click the executable file in the file manager or dragg the file into an open terminal and press enter.
