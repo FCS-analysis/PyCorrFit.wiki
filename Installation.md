@@ -10,5 +10,5 @@ Download the zip file, extract the executable file (automatically done on modern
 Download the zip file and extract the executable file. To launch the application, double-click the executable file in the file manager or dragg the file into an open terminal and press enter.
 
 #### from source
-Running PyCorrFit from source is much more complicated. If you do not have a particular reason to do so, we recommend to use the binary ececutables as described above.
+Running PyCorrFit from source is much more complicated. If you do not have a particular reason to do so, we recommend to use the binary executables as described above.
 A general description of the tasks that need to be performed to run the python scripts, is given [here](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source).
