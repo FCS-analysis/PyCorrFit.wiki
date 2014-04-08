@@ -79,7 +79,20 @@ Windows (XP/7)
 	http://sourceforge.net/projects/matplotlib/files/matplotlib/ (unicode version)   
 	http://sourceforge.net/projects/scipy/files/scipy/  	
 	http://code.google.com/p/sympy/downloads/list   	
-	http://www.wxpython.org/download.php   
+	http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/ (unicode version)   
 	
-- In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly).   
-	http://www.miktex.org/
+- In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly) from http://www.miktex.org/.
+
+Mac OSx
+--------
+- Download and install Python 2.7.3:   
+	http://www.python.org/download/releases/2.7.3/
+
+- numpy, matplotlib, scipy, sympy, and wxpython (unicode) have to be manually installed (for Python 2.7)   
+        http://sourceforge.net/projects/numpy/files/NumPy/
+	http://sourceforge.net/projects/matplotlib/files/matplotlib/ (unicode version)   
+	http://sourceforge.net/projects/scipy/files/scipy/  	
+	http://code.google.com/p/sympy/downloads/list   	
+	http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/ (unicode version)   
+	
+- In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
