@@ -14,6 +14,8 @@ Optional packages for Latex plotting:
     texlive-math-extra  
     texlive-science  
 
+**Note:** If you do not have the above `python-`packages installed, installing PyCorrFit with pip will probably not work. For more information on installing these packages on Linux/Mac/Windows, see https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source.
+
 
 There are several tutorials on how to install python packages with pip or easy_install (e.g. [here](http://www.pythonforbeginners.com/basics/how-to-use-python-virtualenv/)).
 
