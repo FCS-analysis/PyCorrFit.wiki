@@ -85,6 +85,8 @@ Windows (XP/7)
 
 Mac OSx
 --------
+There are two ways to get PyCorrFit running. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with packages (using .dmg files) as described here:
+
 - Download and install Python 2.7.3:   
 	http://www.python.org/download/releases/2.7.3/
 
