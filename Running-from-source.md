@@ -1,5 +1,6 @@
-The Python language enables the program to be run on many different platforms.
-If you do not want to install Python on your system, checkout the [releases](https://github.com/paulmueller/PyCorrFit/releases) for pre-compiled binaries.
+**This article describes how to run PyCorrFit from source using Python. For general installation instructions, see [Installation](https://github.com/paulmueller/PyCorrFit/wiki/Installation).**
+
+You do not need to install Python on your system. Checkout the [releases](https://github.com/paulmueller/PyCorrFit/releases) for pre-compiled binaries.
 
 PyCorrFit is in the [Python Package Index](https://pypi.python.org/pypi/pycorrfit) and [can be easily installed via pip](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip).
 
