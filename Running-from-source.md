@@ -74,7 +74,7 @@ The following points make `python2.7` the default when executing `python`.
 
         sudo pip2.7 install sympy pyyaml nose
 
-- Get the sources of PyCorrFit from [Releases](https://github.com/paulmueller/PyCorrFit/releases) or by cloning PyCorrFit using [Git 1.8.4.2](http://code.google.com/p/git-osx-installer/).
+- Get the sources of PyCorrFit from [Releases](https://github.com/paulmueller/PyCorrFit/releases), by cloning PyCorrFit using [Git 1.8.4.2](http://code.google.com/p/git-osx-installer/), or by [installing PyCorrFit using pip](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip).
 
 - In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
 
