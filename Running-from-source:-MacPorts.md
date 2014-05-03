@@ -2,7 +2,7 @@
 
 PyCorrFit can be run using [MacPorts](www.macports.org).
 
-1. Install MacPorts   
+1. Install Python 2.7 using MacPorts   
 
        `sudo port install python27` 
 
