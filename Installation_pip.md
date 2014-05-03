@@ -14,7 +14,7 @@ First, make sure you have python2.7 these packages installed on your system. We 
     python-scipy  
     python-sympy  
     python-virtualenv  
-    python-wxgtk2.8-dbg  
+    python-wxgtk2.8   
     python-yaml   
 
 Optional packages for Latex plotting:
