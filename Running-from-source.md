@@ -25,7 +25,7 @@ Alternatively, to run PyCorrFit from source, download the contents of this repos
 - wxPython 2.8.12.1 (make sure to install the **unicode** version)
         http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/
 
-##### Windows
+#### Windows
 After the installation of the above packages, the following modifications need to be made.
 
 - Download and install setuptools (for Python 2.7):   
