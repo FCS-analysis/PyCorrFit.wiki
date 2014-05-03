@@ -97,7 +97,7 @@ The following points make `python2.7` the default when executing `python`.
 		ghostscript
 		texlive-latex-base
 		texlive-math-extra
-                texlive-science 
+            texlive-science
 
 
 [This article](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
