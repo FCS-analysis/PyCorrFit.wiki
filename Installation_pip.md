@@ -1,5 +1,11 @@
 **This article describes the installation using pip. For general installation instructions, see [Installation](https://github.com/paulmueller/PyCorrFit/wiki/Installation).**
 
+PyCorrFit can be installed with pip by executing:
+
+    pip install pycorrfit
+
+This article describes the installation of pip, all requirements, and PyCorrFit on Unix-like systems.
+
 First, make sure you have python2.7 these packages installed on your system. We will use them with the *system-site-packages* option from within our virtual environment.
 
     python-matplotlib  
