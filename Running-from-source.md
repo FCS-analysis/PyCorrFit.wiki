@@ -80,8 +80,16 @@ The following points make `python2.7` the default when executing `python`.
 
 
 #### Debian/Ubuntu (Linux)
+- Install the following packages:
 
-- [This article](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
+        python-matplotlib  
+        python-numpy  
+        python-pip  
+        python-scipy  
+        python-sympy  
+        python-virtualenv  
+        python-wxgtk2.8 
+        python-yaml  
 
 - In order to use the Latex-plotting features of PyCorrFit, install
 
@@ -89,7 +97,11 @@ The following points make `python2.7` the default when executing `python`.
 		ghostscript
 		texlive-latex-base
 		texlive-math-extra
-    
+                texlive-science 
+
+
+[This article](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
+
 - The following steps are optional but might increase performance on **Ubuntu 12.04**. Up-to-date python packages can easily be installed using pip. 
 	- Install
 
