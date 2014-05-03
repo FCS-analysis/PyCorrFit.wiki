@@ -56,9 +56,9 @@ The following points make `python2.7` the default when execution `python`.
         sudo rm -f python
         sudo ln -s /Library/Frameworks/Python.framework/Versions/Current/bin/python python
 
-- Download and unpack setuptools:
+- Download and unpack setuptools from
         https://pypi.python.org/pypi/setuptools
-    Install setuptools.
+    and install with
 
         sudo python /path/to/ez_setup.py
 
