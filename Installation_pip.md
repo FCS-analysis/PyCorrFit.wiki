@@ -10,11 +10,12 @@ First, make sure you have python2.7 these packages installed on your system. We 
 
     python-matplotlib  
     python-numpy  
+    python-pip  
     python-scipy  
     python-sympy  
-    python-yaml   
+    python-virtualenv  
     python-wxgtk2.8-dbg  
-    python-pip  
+    python-yaml   
 
 Optional packages for Latex plotting:
 
