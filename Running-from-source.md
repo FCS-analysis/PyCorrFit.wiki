@@ -8,10 +8,25 @@ Alternatively, to run PyCorrFit from source, download the contents of this repos
 
 	python PyCorrFit/src/PyCorrFit.py
 
-#### Windows
+#### Requirements (Windows and Mac OSx)
 
-- Download and install Python 2.7.3:   
-	http://www.python.org/download/releases/2.7.3/
+- Python 2.7.6
+	http://www.python.org/download/releases/2.7.6/
+
+- NumPy 1.7.1
+        http://sourceforge.net/projects/numpy/files/NumPy/1.7.1/
+
+- SciPy 0.12.0
+        http://sourceforge.net/projects/scipy/files/scipy/0.12.0/
+
+- matplotlib 1.2.1
+        http://matplotlib.org/downloads.html
+
+- wxPython 2.8.12.1 (make sure to install the **unicode** version)
+        http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/
+
+##### Windows
+After the installation of the above packages, the following modifications need to be made.
 
 - Download and install setuptools (for Python 2.7):   
 	http://pypi.python.org/pypi/setuptools#windows
@@ -20,31 +35,45 @@ Alternatively, to run PyCorrFit from source, download the contents of this repos
 
 		C:\Python27;C:\Python27\Scripts
 
-- In a [command line](http://www.computerhope.com/issues/chdos.htm), execute:   
+- In a [command line](http://www.computerhope.com/issues/chdos.htm), install PyYAML and sympy.  
 
-		easy_install numpy pyyaml 
+		easy_install pyyaml sympy
 
-- matplotlib, scipy, sympy, and wxpython (unicode) have to be manually installed (for Python 2.7)   
-	http://sourceforge.net/projects/matplotlib/files/matplotlib/ (unicode version)   
-	http://sourceforge.net/projects/scipy/files/scipy/  	
-	http://code.google.com/p/sympy/downloads/list   	
-	http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/ (unicode version)   
-	
 - In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly) from http://www.miktex.org/.
 
-#### Mac OSx
-There are two ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with packages (using .dmg files) as described here:
+#### Mac OSx 10.6.8
+There are two ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
 
-- Download and install Python 2.7.3:   
-	http://www.python.org/download/releases/2.7.3/
+The following points make `python2.7` the default when execution `python`.
+- Create a soft link in /Library/Frameworks/Python.framework/Versions/
 
-- numpy, matplotlib, scipy, sympy, and wxpython (unicode) have to be manually installed (for Python 2.7)   
-        http://sourceforge.net/projects/numpy/files/NumPy/
-	http://sourceforge.net/projects/matplotlib/files/matplotlib/ (unicode version)   
-	http://sourceforge.net/projects/scipy/files/scipy/  	
-	http://code.google.com/p/sympy/downloads/list   	
-	http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/ (unicode version)   
-	
+        cd /Library/Frameworks/Python.framework/Versions/
+        sudo ln -s 2.7 Current
+ 
+- Switch the /usr/bin/python link to point to current python link.
+
+        cd /usr/bin
+        sudo rm -f python
+        sudo ln -s /Library/Frameworks/Python.framework/Versions/Current/bin/python python
+
+- Download and unpack setuptools:
+        https://pypi.python.org/pypi/setuptools
+    Install setuptools.
+
+        sudo python /path/to/ez_setup.py
+
+- Install pip
+
+        sudo easy_install-2.7 pip
+
+- In order to install PyYAML, XCode needs to be installed (A registration with Apple is necessary).
+    For OS 10.6.8, install XCode 3.2
+    https://developer.apple.com/downloads/index.action#
+
+- Install sympy and PyYAML
+
+        sudo pip2.7 install sympy pyyaml nose
+
 - In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
 
 
