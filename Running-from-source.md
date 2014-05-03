@@ -44,13 +44,13 @@ After the installation of the above packages, the following modifications need t
 #### Mac OSx 10.6.8
 There are two ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
 
-The following points make `python2.7` the default when execution `python`.
+The following points make `python2.7` the default when executing `python`.
 - Create a soft link in /Library/Frameworks/Python.framework/Versions/
 
         cd /Library/Frameworks/Python.framework/Versions/
         sudo ln -s 2.7 Current
  
-- Switch the /usr/bin/python link to point to current python link.
+- Switch the /usr/bin/python link to point to Python 2.7.
 
         cd /usr/bin
         sudo rm -f python
@@ -73,6 +73,8 @@ The following points make `python2.7` the default when execution `python`.
 - Install sympy and PyYAML
 
         sudo pip2.7 install sympy pyyaml nose
+
+- Get the sources of PyCorrFit from [Releases](https://github.com/paulmueller/PyCorrFit/releases) or by cloning PyCorrFit using [Git 1.8.4.2](http://code.google.com/p/git-osx-installer/).
 
 - In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
 
