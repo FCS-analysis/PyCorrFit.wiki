@@ -78,6 +78,15 @@ The following points make `python2.7` the default when executing `python`.
 
 - In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
 
+- Compiling code with PyInstaller did not work with sympy version 0.12.0. I used an older version
+
+        pip install sympy==0.7.3
+
+    and had to rename (or remove) the file 
+
+        /Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/sympy/mpmath/libmp/exec_py3.py
+
+    that PyInstaller was complaining about.
 
 #### Debian/Ubuntu (Linux)
 - Install the following packages:
