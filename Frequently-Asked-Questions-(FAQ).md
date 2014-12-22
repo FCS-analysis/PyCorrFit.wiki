@@ -28,7 +28,7 @@ PyCorrFit is written in Python. Any operating system with a Python installation 
     If you wish to have a binary for your operating system or if the binary does not work, you can [file an issue](https://github.com/paulmueller/PyCorrFit/wiki/Creating-a-new-issue).
 
 3. ##### I would like to create my own binaries. How do I proceed?
-It is not necessary to compile the program, once the Python environment is set up. However, if you wish to compile and distribute PyCorrFit with your own patches, you can use [PyInstaller](http://www.pyinstaller.org). Have a look at the [Pyinstaller How-To](https://github.com/paulmueller/PyCorrFit/tree/master/pyinstaller-howto) for more information.
+It is not necessary to compile the program, once the Python environment is set up. However, if you wish to compile and distribute PyCorrFit with your own patches, you can use [PyInstaller](http://www.pyinstaller.org). Have a look at the [Pyinstaller How-To](https://github.com/paulmueller/PyCorrFit/tree/master/freeze_pyinstaller) for more information.
 
 4. ##### PyCorrFit has been "debianized". Why am I not able to find it in the repositories via `apt-cache search pycorrfit`?
 PyCorrFit is a relatively young software. Currently, it is available in the unstable branch ([PyCorrFit in sid](https://packages.debian.org/en/sid/pycorrfit)) and in the testing branch ([PyCorrFit in jessie](https://packages.debian.org/en/jessie/python/pycorrfit)).  
