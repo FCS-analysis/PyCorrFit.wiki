@@ -6,7 +6,12 @@ PyCorrFit is in the [Python Package Index](https://pypi.python.org/pypi/pycorrfi
 
 Alternatively, to run PyCorrFit from source, download the contents of this repository, install the necessary modules (see below), and execute
 
-	python PyCorrFit/src/PyCorrFit.py
+	python PyCorrFit/pycorrfit/PyCorrFit.py
+
+or
+
+        python -m pycorrfit
+
 
 #### Requirements (Windows and Mac OSx)
 
