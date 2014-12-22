@@ -31,30 +31,30 @@ There are several tutorials on how to install python packages with pip or easy_i
 We will install PyCorrFit in a virtual environment.
 First, create a directory for virtual environments.
   
-    mkdir ~/virtualenvironment  
+    mkdir ~/ve_pycorrfit  
 
 Create the virtual environment with system-site-packages enabled.
 
-    virtualenv ~/virtualenvironment/pycorrfit  --system-site-packages  
+    virtualenv ~/ve_pycorrfit  --system-site-packages  
 
 This should have also installed pip in the *bin* subdirectory.
 Activate the environment.
 
-    cd ~/virtualenvironment/pycorrfit/bin  
-    source activate  
+    source ~/ve_pycorrfit/bin/activate 
+       
 
 Install PyCorrFit using pip.
 This should install all dependencies, except the latex plotting features (see documentation).    
 
     pip install pycorrfit  
 
-Run PyCorrFit:
+Run PyCorrFit (located in the `~/ve_pycorrfit/bin/` directory):
 
-    ~/virtualenvironment/pycorrfit/bin/pycorrfit
+    pycorrfit
 
 or alternatively:
 
-    python ~/virtualenvironment/pycorrfit/lib/python2.7/site-packages/pycorrfit/PyCorrFit.py
+    python -m pycorrfit
 
 Deactivate the environment after you are done.
 
