@@ -6,6 +6,11 @@ PyCorrFit is in the [Python Package Index](https://pypi.python.org/pypi/pycorrfi
 
 Alternatively, to run PyCorrFit from source, download the contents of this repository, install the necessary modules (see below), and execute
 
+    python setup.py build_ext --inplace
+
+to build the Cython modules.
+To run PyCorrFit, execute
+
 	python PyCorrFit/pycorrfit/PyCorrFit.py
 
 or
