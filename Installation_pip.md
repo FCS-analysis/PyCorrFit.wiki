@@ -17,6 +17,9 @@ First, make sure you have python2.7 these packages installed on your system. We 
     python-wxgtk2.8   
     python-yaml   
 
+If `wxgtk2.8` is not available, install `wxpython3`, `wxgtk3.0` or any
+ other package that will get you wxPython3. wxPython3 is supported as 
+of PyCorrFit 0.8.8 but wxPython 2.8.12.1 still works.
 Optional packages for Latex plotting:
 
     texlive-latex-extra  

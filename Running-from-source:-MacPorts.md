@@ -29,7 +29,7 @@ PyCorrFit can be run using [MacPorts](www.macports.org).
 
 7. Execute PyCorrFit
 
-      `python pycorrfit/PyCorrFit.py`.
+      `python -m pycorrfit`.
 
 Off-topic:  
 If you need opencv, you would have to install it with `sudo port install opencv +python27`    

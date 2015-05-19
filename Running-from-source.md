@@ -9,16 +9,12 @@ Alternatively, to run PyCorrFit from source, download the contents of this repos
     python setup.py build_ext --inplace
 
 to build the Cython modules.
-To run PyCorrFit, execute
-
-	python PyCorrFit/pycorrfit/PyCorrFit.py
-
-or
+To run PyCorrFit, go to the `PyCorrFit` directory and execute
 
     python -m pycorrfit
 
 
-#### Requirements (Windows and Mac OSx)
+#### Requirements
 
 - Python 2.7.6
 	http://www.python.org/download/releases/2.7.6/
@@ -35,11 +31,18 @@ or
 - wxPython 2.8.12.1 (make sure to install the **unicode** version)
         http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/
 
-#### Windows 7
-Install Anaconda.
+#### Windows
+The Anaconda distribution comes with almost all the packages preinstalled.
+Download and install it. If wxPython is not available, install it via
 
-#### Windows XP
-After the installation of the above packages, the following modifications need to be made.
+    conda install wxpython
+
+
+In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly) from http://www.miktex.org/.
+
+##### Without Anaconda
+You may install Python an the required packagages by hand. This, however
+might lead to a couple of problems that can be solved like this:
 
 - Download and install setuptools (for Python 2.7):   
 	http://pypi.python.org/pypi/setuptools#windows
@@ -52,10 +55,17 @@ After the installation of the above packages, the following modifications need t
 
 		easy_install pyyaml sympy
 
-- In order to use the Latex-plotting features of PyCorrFit, install MikTex with automatic package download (Install missing packages on-the-fly) from http://www.miktex.org/.
 
-#### Mac OSx 10.6.8
-There are two ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
+#### MacOS X
+One way to run PyCorrFit from source is to install python via homebrew.
+The exact commands to make PyCorrFit run on a mac are located in the `.travis.yml`
+file at the root of the repository.
+
+The most easy installation is probably via the Anaconda distribution. Beware that
+you might need to patch the wx.lib.plot module with `/freeze_travis/wxPython-3.0.2.0-plot.patch`.
+
+##### Alternatives
+There are two other ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
 
 The following points make `python2.7` the default when executing `python`.
 - Create a soft link in /Library/Frameworks/Python.framework/Versions/
@@ -102,55 +112,4 @@ The following points make `python2.7` the default when executing `python`.
     that PyInstaller was complaining about.
 
 #### Debian/Ubuntu (Linux)
-- Install the following packages:
-
-        python-matplotlib  
-        python-numpy  
-        python-pip  
-        python-scipy  
-        python-sympy  
-        python-virtualenv  
-        python-wxgtk2.8 
-        python-yaml  
-
-- In order to use the Latex-plotting features of PyCorrFit, install
-
-        dvipng  
-        ghostscript  
-        texlive-latex-base  
-        texlive-math-extra  
-        texlive-science  
-
-
 [This article](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
-
-- The following steps are optional but might increase performance on **Ubuntu 12.04**. Up-to-date python packages can easily be installed using pip. 
-	- Install
-
-			gfortran 
-			g++ 
-			liblapack-dev 
-			libblas-dev 
-			libpng12-dev 
-			libxft-dev 
-			make 
-			python-dev 
-			python-pip 
-			python-virtualenv
-
-	- Create a virtual python environment with the system-site-packages option.
-
-			virtualenv PyCorrFit_env --system-site-packages
-
-	- Activate the virtual environment (Perform this step before executing "python PyCorrFit.py").
-
-			cd PyCorrFit_env 
-			source bin/activate
-
-	- Install latest python packages into that environment:
-
-			pip install -U sympy
-
-	- If numpy and scipy are not up-to-date:
-
-			pip install -U numpy scipy
