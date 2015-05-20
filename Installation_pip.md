@@ -2,7 +2,7 @@
 
 PyCorrFit can be installed with pip by executing:
 
-    pip install pycorrfit
+    pip install pycorrfit[GUI]
 
 This article describes the installation of pip, all requirements, and PyCorrFit on Unix-like systems.
 
@@ -49,7 +49,7 @@ Activate the environment.
 Install PyCorrFit using pip.
 This should install all dependencies, except the latex plotting features (see documentation).    
 
-    pip install pycorrfit  
+    pip install pycorrfit[GUI]  
 
 Run PyCorrFit (located in the `~/ve_pycorrfit/bin/` directory):
 
