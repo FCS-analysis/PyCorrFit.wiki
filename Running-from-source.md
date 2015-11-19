@@ -19,14 +19,22 @@ To run PyCorrFit, go to the `PyCorrFit` directory and execute
 - Python 2.7.6
 	http://www.python.org/download/releases/2.7.6/
 
+- Cython 0.22
+
+- lmfit
+
+- matplotlib 1.2.1
+        http://matplotlib.org/downloads.html
+
 - NumPy 1.7.1
         http://sourceforge.net/projects/numpy/files/NumPy/1.7.1/
+
+- PyYAML 3.1.1
 
 - SciPy 0.12.0
         http://sourceforge.net/projects/scipy/files/scipy/0.12.0/
 
-- matplotlib 1.2.1
-        http://matplotlib.org/downloads.html
+- sympy 0.7.6
 
 - wxPython 2.8.12.1 (make sure to install the **unicode** version)
         http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/
