@@ -1,4 +1,4 @@
-**This article describes the installation on a Mac using MacPorts. For general installation instructions, see [Installation](https://github.com/paulmueller/PyCorrFit/wiki/Installation).**
+**This article describes the installation on a Mac using MacPorts. For general installation instructions, see [Installation](https://github.com/FCS-analysis/PyCorrFit/wiki/Installation).**
 
 PyCorrFit can be run using [MacPorts](www.macports.org).
 

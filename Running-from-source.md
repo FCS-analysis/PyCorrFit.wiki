@@ -1,8 +1,8 @@
-**This article describes how to run PyCorrFit from source using Python. For general installation instructions, see [Installation](https://github.com/paulmueller/PyCorrFit/wiki/Installation).**
+**This article describes how to run PyCorrFit from source using Python. For general installation instructions, see [Installation](https://github.com/FCS-analysis/PyCorrFit/wiki/Installation).**
 
-You do not need to install Python on your system. Checkout the [releases](https://github.com/paulmueller/PyCorrFit/releases) for pre-compiled binaries.
+You do not need to install Python on your system. Checkout the [releases](https://github.com/FCS-analysis/PyCorrFit/releases) for pre-compiled binaries.
 
-PyCorrFit is in the [Python Package Index](https://pypi.python.org/pypi/pycorrfit) and [can be easily installed via pip](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip).
+PyCorrFit is in the [Python Package Index](https://pypi.python.org/pypi/pycorrfit) and [can be easily installed via pip](https://github.com/FCS-analysis/PyCorrFit/wiki/Installation_pip).
 
 Alternatively, to run PyCorrFit from source, download the contents of this repository, install the necessary modules (see below), and execute
 
@@ -73,7 +73,7 @@ The most easy installation is probably via the Anaconda distribution. Beware tha
 you might need to patch the wx.lib.plot module with `/freeze_travis/wxPython-3.0.2.0-plot.patch`.
 
 ##### Alternatives
-There are two other ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/paulmueller/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
+There are two other ways to install the dependencies for PyCorrFit. [Installing with MacPorts](https://github.com/FCS-analysis/PyCorrFit/wiki/Running-from-source:-MacPorts) or manually installing Python with the packages listed above (.dmg files) as described here.
 
 The following points make `python2.7` the default when executing `python`.
 - Create a soft link in /Library/Frameworks/Python.framework/Versions/
@@ -105,7 +105,7 @@ The following points make `python2.7` the default when executing `python`.
 
         sudo pip2.7 install sympy pyyaml nose
 
-- Get the sources of PyCorrFit from [Releases](https://github.com/paulmueller/PyCorrFit/releases), by cloning PyCorrFit using [Git 1.8.4.2](http://code.google.com/p/git-osx-installer/), or by [installing PyCorrFit using pip](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip).
+- Get the sources of PyCorrFit from [Releases](https://github.com/FCS-analysis/PyCorrFit/releases), by cloning PyCorrFit using [Git 1.8.4.2](http://code.google.com/p/git-osx-installer/), or by [installing PyCorrFit using pip](https://github.com/FCS-analysis/PyCorrFit/wiki/Installation_pip).
 
 - In order to use the Latex-plotting features of PyCorrFit, install MacTex from	http://tug.org/mactex/.
 
@@ -120,4 +120,4 @@ The following points make `python2.7` the default when executing `python`.
     that PyInstaller was complaining about.
 
 #### Debian/Ubuntu (Linux)
-[This article](https://github.com/paulmueller/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
+[This article](https://github.com/FCS-analysis/PyCorrFit/wiki/Installation_pip) describes the recommended way to run PyCorrFit from source in a build environment.
