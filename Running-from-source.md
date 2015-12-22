@@ -21,7 +21,7 @@ To run PyCorrFit, go to the `PyCorrFit` directory and execute
 
 - Cython 0.22
 
-- lmfit
+- lmfit 0.9.2
 
 - matplotlib 1.2.1
         http://matplotlib.org/downloads.html
